@@ -1,0 +1,3 @@
+export const APP_NAME = "APP_NAME";
+export const GREETING_MESSAGE = "GREETING_MESSAGE";
+export const GREETING_SERVICE = "GREETING_SERVICE";
